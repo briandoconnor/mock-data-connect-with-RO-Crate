@@ -216,3 +216,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+__pycache__/
+*.pyc
+*.duckdb
+*.duckdb.wal
+.env
+out/
+*.zip
+!data/*.csv
+.DS_Store
